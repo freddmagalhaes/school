@@ -67,7 +67,7 @@ export const RootLogin = () => {
         });
       }, 3000);
 
-    } catch (err) {
+    } catch {
       setErro('Ocorreu um erro inesperado.');
       setCarregando(false);
     }
