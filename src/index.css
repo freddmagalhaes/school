@@ -4,7 +4,7 @@
 /* ============================================================
    Dark Mode — Tailwind v4
    Ativa as classes dark: quando o elemento <html> tiver a classe 'dark'.
-   O painel BackOffice (/ops) usa cores hardcoded e NÃO depende disto.
+   O painel BackOffice (/ops) usa os mesmos tokens.
    ============================================================ */
 @custom-variant dark (&:where(.dark, .dark *));
 
