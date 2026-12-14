@@ -17,12 +17,12 @@ const FILES = process.env.RLS_BASE === 'producao'
   ? ['tests/00_supabase_stub.sql', 'tests/schema_producao.sql']
   : [
       'tests/00_supabase_stub.sql',
-      'schema.sql',
-      'fase1_academico.sql',
-      'fase1_diario.sql',
-      'fase2_financeiro.sql',
-      'lgpd_setup.sql',
-      'production_setup.sql',
+      'base/schema.sql',
+      'base/fase1_academico.sql',
+      'base/fase1_diario.sql',
+      'base/fase2_financeiro.sql',
+      'base/lgpd_setup.sql',
+      'base/production_setup.sql',
     ];
 
 const withDb = (name) => {
