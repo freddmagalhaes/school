@@ -51,6 +51,6 @@ Este documento lista os principais cenários de ponta a ponta para validar o sis
 - Para `Admin`/`Diretor`, validar saldo e contratos próximos.
 
 ## 8. Ambiente de produção
-- Executar o script `supabase/production_setup.sql` antes de publicar.
+- Executar o script `supabase/base/production_setup.sql` antes de publicar.
 - Confirmar que todos os dados de mock foram removidos das telas.
 - Validar que operações reais são gravadas no banco e exibidas corretamente.

@@ -95,7 +95,7 @@ VITE_SUPABASE_URL=<sua_url>
 VITE_SUPABASE_ANON_KEY=<sua_chave>
 
 # subir schema no Supabase
-# supabase/schema.sql
+# supabase/base/schema.sql
 
 # iniciar aplicação
 npm run dev
