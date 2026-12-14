@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test:rls": "node --test --test-concurrency=1 \"supabase/tests/**/*.test.mjs\""
+    "test:rls": "node --test --test-concurrency=1 \"supabase/tests/**/*.test.mjs\"",
+    "test:unit": "vitest run"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.103.3",
@@ -36,6 +37,7 @@
     "pg": "^8.23.1",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.0",
-    "vite": "^8.0.4"
+    "vite": "^8.0.4",
+    "vitest": "^5.1.2"
   }
 }
