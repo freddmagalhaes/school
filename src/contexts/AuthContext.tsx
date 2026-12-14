@@ -116,7 +116,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       } else {
         setIsSystemRoot(false);
       }
-    } catch (e) {
+    } catch {
       setIsSystemRoot(false);
     }
   };

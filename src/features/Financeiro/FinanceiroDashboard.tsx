@@ -66,7 +66,7 @@ export const FinanceiroDashboard: React.FC = () => {
       const linkWa = GeradorBoletos.formatarMensagemWhatsApp(dados, fatura);
       window.open(linkWa, '_blank');
       setFaturaGerada(fatura);
-    } catch (e) {
+    } catch {
       alert('Erro ao gerar cobrança.');
     } finally {
       setGerandoId(null);

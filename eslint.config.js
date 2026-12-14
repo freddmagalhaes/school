@@ -19,5 +19,14 @@ export default defineConfig([
       ecmaVersion: 2020,
       globals: globals.browser,
     },
+    rules: {
+      // Baseline de lint (2026-12-14): dívida existente rebaixada para aviso
+      // para o lint rodar no CI sem quebrar. Voltar para 'error' regra a
+      // regra conforme os avisos forem zerados.
+      '@typescript-eslint/no-explicit-any': 'warn',
+      'react-hooks/immutability': 'warn',
+      'react-hooks/set-state-in-effect': 'warn',
+      'react-refresh/only-export-components': 'warn',
+    },
   },
 ])

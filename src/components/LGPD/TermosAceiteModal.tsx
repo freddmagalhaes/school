@@ -27,7 +27,7 @@ export const TermosAceiteModal: React.FC = () => {
 
       // Destranca a UI localmente sem precisar fazer fetch de novo
       setTermosAceitos();
-    } catch (err: any) {
+    } catch {
       setErro('Erro ao registrar o aceite. Tente novamente.');
       setSalvando(false);
     }
